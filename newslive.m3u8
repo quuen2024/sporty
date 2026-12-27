@@ -546,6 +546,67 @@ http://013tv.com:8080/F12744/346751ce/264769
 #KODIPROP:inputstream.adaptive.license_key=https://vision.mikrofast.my.id/license?id=47
 https://dsgtq5sngxkde.cloudfront.net/zeebioskop/index.m3u8
 --------------------------------------------------------------------------------------------
+#EXTINF:-1 tvg-id="ags.id" tvg-logo="https://raw.githubusercontent.com/quuen2024/life/refs/heads/queen/AGSBioskopIndonesia.png" group-title="AGS_Channels",AGS BIOSKOP ASIA
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:101.0) Gecko/20100101 Firefox/101.0
+#EXTVLCOPT:network-caching=12000
+#EXTVLCOPT:deinterlace=1
+#EXTVLCOPT:deinterlace-mode=linear
+#EXTVLCOPT:avcodec-hw=any
+#EXTVLCOPT:http-reconnect=true
+#EXTVLCOPT:http-continuous=true
+https://xcpro.biz.id:443/play/dYV3B3XWN54ZV-b1bZJcnlamYgyGcbZQOH8hOqlgE-0
+
+#EXTINF:-1 tvg-id="ags.id" tvg-logo="https://raw.githubusercontent.com/quuen2024/life/refs/heads/queen/AGSBioskopIndonesia.png" group-title="AGS_Channels",AGS BIOSKOP INDONESIA
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:101.0) Gecko/20100101 Firefox/101.0
+#EXTVLCOPT:network-caching=12000
+#EXTVLCOPT:deinterlace=1
+#EXTVLCOPT:deinterlace-mode=linear
+#EXTVLCOPT:avcodec-hw=any
+#EXTVLCOPT:http-reconnect=true
+#EXTVLCOPT:http-continuous=true
+https://xcpro.biz.id:443/play/dYV3B3XWN54ZV-b1bZJcnjT7Pleimq6kGu5u8wk5fKY
+
+#EXTINF:-1 tvg-id="ags.id" tvg-logo="https://raw.githubusercontent.com/quuen2024/life/refs/heads/queen/AGSBioskopIndonesia.png" group-title="AGS_Channels",AGS BIOSKOP ADVENTURE
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:101.0) Gecko/20100101 Firefox/101.0
+#EXTVLCOPT:network-caching=12000
+#EXTVLCOPT:deinterlace=1
+#EXTVLCOPT:deinterlace-mode=linear
+#EXTVLCOPT:avcodec-hw=any
+#EXTVLCOPT:http-reconnect=true
+#EXTVLCOPT:http-continuous=true
+https://xcpro.biz.id:443/play/dYV3B3XWN54ZV-b1bZJcnoAJsa-p_DbXtk1QFyEm5Sw
+
+#EXTINF:-1 tvg-id="ags.id" tvg-logo="https://raw.githubusercontent.com/quuen2024/life/refs/heads/queen/AGSBioskopIndonesia.png" group-title="AGS_Channels",AGS BIOSKOP ACTIONS
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:101.0) Gecko/20100101 Firefox/101.0
+#EXTVLCOPT:network-caching=12000
+#EXTVLCOPT:deinterlace=1
+#EXTVLCOPT:deinterlace-mode=linear
+#EXTVLCOPT:avcodec-hw=any
+#EXTVLCOPT:http-reconnect=true
+#EXTVLCOPT:http-continuous=true
+https://xcpro.biz.id:443/play/dYV3B3XWN54ZV-b1bZJcnrGwgMAONzS0eHXry7a8Hdk
+
+#EXTINF:-1 tvg-id="ags.id" tvg-logo="https://raw.githubusercontent.com/quuen2024/life/refs/heads/queen/AGSBioskopIndonesia.png" group-title="AGS_Channels",AGS BIOSKOP PREMIERE
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:101.0) Gecko/20100101 Firefox/101.0
+#EXTVLCOPT:network-caching=12000
+#EXTVLCOPT:deinterlace=1
+#EXTVLCOPT:deinterlace-mode=linear
+#EXTVLCOPT:avcodec-hw=any
+#EXTVLCOPT:http-reconnect=true
+#EXTVLCOPT:http-continuous=true
+https://xcpro.biz.id:443/play/dYV3B3XWN54ZV-b1bZJcnm5ohnnORw-N1qSHTa6RYZ0
+
+#EXTINF:-1 tvg-id="ags.id" tvg-logo="https://raw.githubusercontent.com/quuen2024/life/refs/heads/queen/AGSBioskopIndonesia.png" group-title="AGS_Channels",AGS BIOSKOP ANIMATION
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:101.0) Gecko/20100101 Firefox/101.0
+#EXTVLCOPT:network-caching=12000
+#EXTVLCOPT:deinterlace=1
+#EXTVLCOPT:deinterlace-mode=linear
+#EXTVLCOPT:avcodec-hw=any
+#EXTVLCOPT:http-reconnect=true
+#EXTVLCOPT:http-continuous=true
+https://xcpro.biz.id:443/play/dYV3B3XWN54ZV-b1bZJcnln9WV9nZwdgRzA_d6wvmJ0
+
+==============================================================================================
 ##        A I R T E L
 ##===========================
 #EXTINF:-1 tvg-id="MoviesNowPlus.in@SD" group-title="AIRTEL" tvg-logo="https://d229kpbsb5jevy.cloudfront.net/timesplay/content/common/logos/channel/logos/leazcc.jpeg",MN+
